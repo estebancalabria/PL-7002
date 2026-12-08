@@ -40,8 +40,11 @@ Al finalizar el laboratorio, podrás:
 
    **Informe de información del dispositivo**
 
-5. Seleccioná el desencadenador **Desencadenar un flujo manualmente**.
-6. Hacé clic en **Crear**.
+5. Seleccioná el desencadenador:
+   
+     **Herramientas Integradas**- > **Desencadenar un flujo manualmente**.
+
+7. Hacé clic en **Crear**.
 
 ## Paso 2. Agregar una acción para enviar un correo
 
