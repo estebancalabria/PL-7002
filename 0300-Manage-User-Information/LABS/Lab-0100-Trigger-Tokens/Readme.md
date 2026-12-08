@@ -1,266 +1,284 @@
-# Lab: Create an Instant Flow Using Trigger Tokens
+# Laboratorio: Crear un flujo instantáneo utilizando información del dispositivo
 
-**Course:** PL-7002 – Create and Manage Automated Processes by Using Power Automate  
-**Duration:** 30–40 minutes  
-**Type:** Hands-on Lab
+**Curso:** PL-7002 – Crear y administrar procesos automatizados mediante Power Automate  
+**Duración estimada:** 30–40 minutos  
+**Modalidad:** Laboratorio práctico
 
-## Objective
+## Objetivo
 
-Create an instant cloud flow that uses information automatically provided by a mobile device, including location, date, time, and user information.
+Crear un flujo instantáneo de Power Automate que utilice información proporcionada automáticamente por un dispositivo móvil, incluyendo ubicación geográfica, fecha, hora e información del usuario.
 
-The flow will send an email containing the available information to the user who executes it.
+El flujo enviará un correo electrónico con los datos obtenidos a la misma persona que lo ejecuta.
 
-By completing this lab, you will learn to:
+Al finalizar el laboratorio, podrás:
 
-- Create an instant cloud flow.
-- Use trigger tokens and dynamic content.
-- Access device information from Power Automate Mobile.
-- Test a flow and inspect its results.
-- Identify missing or unavailable values.
+- Crear un flujo de nube instantáneo.
+- Utilizar tokens del desencadenador.
+- Incorporar contenido dinámico en un correo electrónico.
+- Ejecutar flujos desde Power Automate Mobile.
+- Analizar los resultados de una ejecución.
+- Identificar información faltante o no disponible.
 
-## Prerequisites
+## Requisitos previos
 
-- Access to Microsoft Power Automate.
-- Access to Office 365 Outlook.
-- Power Automate Mobile installed on an Android or iOS device.
-- Permission to access the device's location.
-- An organizational email account.
+- Acceso a Microsoft Power Automate.
+- Acceso a Outlook de Microsoft 365.
+- Aplicación Power Automate Mobile instalada en un dispositivo Android o iOS.
+- Una cuenta profesional o educativa de Microsoft 365.
+- Permisos para acceder a la ubicación del dispositivo.
 
 ---
 
-## Part 1: Create the Instant Cloud Flow
+# Parte 1. Crear el flujo instantáneo
 
-### Step 1: Create a new flow
+## Paso 1. Crear un nuevo flujo
 
-1. Open [Power Automate](https://make.powerautomate.com).
-2. Select **Create**.
-3. Select **Instant cloud flow**.
-4. Enter the following flow name:
+1. Accedé a [Power Automate](https://make.powerautomate.com).
+2. En el menú izquierdo, seleccioná **Crear**.
+3. Seleccioná **Flujo de nube instantáneo**.
+4. Ingresá el siguiente nombre:
 
-   `Device Information Report`
+   **Informe de información del dispositivo**
 
-5. Select **Manually trigger a flow**.
-6. Select **Create**.
+5. Seleccioná el desencadenador **Desencadenar un flujo manualmente**.
+6. Hacé clic en **Crear**.
 
-### Step 2: Add an email action
+## Paso 2. Agregar una acción para enviar un correo
 
-1. Below the trigger, select **+** to add an action.
-2. Search for **Office 365 Outlook**.
-3. Select **Send an email (V2)**.
-4. Configure the action:
+1. Debajo del desencadenador, seleccioná **+** para agregar una acción.
+2. Buscá el conector **Office 365 Outlook**.
+3. Seleccioná la acción **Enviar un correo electrónico (V2)**.
+4. Configurá los siguientes campos:
 
-   - **To:** Your own email address.
-   - **Subject:** Device Information Report
+   **Para:** Tu propia dirección de correo electrónico.
 
-**Important:** Always use your own email address. Do not send the report to other users or distribution lists.
+   **Asunto:** Informe de información del dispositivo
 
-### Step 3: Add trigger tokens to the email
+**Importante:** El correo debe enviarse exclusivamente a tu propia cuenta. No utilices listas de distribución ni direcciones de otros participantes.
 
-In the **Body** field, create the following report:
+## Paso 3. Incorporar los tokens del desencadenador
 
-**Device Information Report**
+En el campo **Cuerpo** del correo, prepará el siguiente contenido:
 
-**Location Information**
+**Informe de información del dispositivo**
 
-- City:
-- Country/Region:
-- Full Address:
-- Latitude:
-- Longitude:
-- Postal Code:
-- State:
-- Street:
+**Información de ubicación**
 
-**Date and Time**
+- Ciudad:
+- País o región:
+- Dirección completa:
+- Latitud:
+- Longitud:
+- Código postal:
+- Provincia o estado:
+- Calle:
 
-- Timestamp:
-- Date:
+**Fecha y hora**
 
-**User Information**
+- Fecha y hora:
+- Fecha:
 
-- User Name:
-- User Email:
+**Información del usuario**
 
-For each field:
+- Nombre de usuario:
+- Correo electrónico del usuario:
 
-1. Place the cursor after the corresponding label.
-2. Open **Dynamic content** using the lightning bolt icon.
-3. Search for the corresponding trigger token.
-4. Select the token to insert it.
+### Insertar el contenido dinámico
 
-Use the following tokens:
+Para cada uno de los campos:
 
-| Field | Trigger token |
+1. Colocá el cursor después de los dos puntos.
+2. Seleccioná el ícono del rayo para abrir **Contenido dinámico**.
+3. Buscá el token correspondiente.
+4. Seleccionalo para incorporarlo al cuerpo del correo.
+
+Utilizá los siguientes tokens:
+
+| Campo del correo | Token |
 |---|---|
-| City | City |
-| Country/Region | Country/Region |
-| Full Address | Full address |
-| Latitude | Latitude |
-| Longitude | Longitude |
-| Postal Code | PostalCode |
-| State | State |
-| Street | Street |
-| Timestamp | Timestamp |
-| Date | Date |
-| User Name | User name |
-| User Email | User email |
+| Ciudad | City |
+| País o región | Country/Region |
+| Dirección completa | Full address |
+| Latitud | Latitude |
+| Longitud | Longitude |
+| Código postal | PostalCode |
+| Provincia o estado | State |
+| Calle | Street |
+| Fecha y hora | Timestamp |
+| Fecha | Date |
+| Nombre de usuario | User name |
+| Correo electrónico | User email |
 
-**Note:** The available tokens depend on the trigger and the environment. If a token is not displayed, do not replace it with an unrelated field. Record which tokens are unavailable and continue with those that can be selected.
+**Nota:** Los nombres de los tokens pueden aparecer traducidos según el idioma de la interfaz. Si alguno no aparece disponible, registrá esa situación y continuá con los demás.
 
-### Step 4: Save the flow
+## Paso 4. Guardar el flujo
 
-1. Select **Save**.
-2. Verify that the flow was saved successfully.
-
----
-
-## Part 2: Execute the Flow from a Mobile Device
-
-### Step 1: Open Power Automate Mobile
-
-1. Open **Power Automate Mobile**.
-2. Sign in using your organizational account.
-3. Verify that you are using the environment where the flow was created.
-4. Navigate to your instant flows.
-5. Locate **Device Information Report**.
-
-### Step 2: Run the flow
-
-1. Select **Device Information Report**.
-2. If prompted, allow Power Automate to access your device's location.
-3. Select **Run Flow**.
-4. Wait for the execution to complete.
-
-### Step 3: Review the email
-
-1. Open Outlook.
-2. Locate the email with the subject **Device Information Report**.
-3. Review the information included in the message.
-
-Answer the following questions:
-
-1. Which location fields contain information?
-2. Are Latitude and Longitude available?
-3. Does Full Address contain a complete address?
-4. Are Date and Timestamp populated?
-5. Are User Name and User Email correct?
-6. Are any fields empty or unavailable?
-
-### Step 4: Inspect the execution
-
-1. Return to Power Automate in your browser.
-2. Open **My flows**.
-3. Select **Device Information Report**.
-4. Open the execution history.
-5. Select the most recent execution.
-6. Inspect the trigger outputs and the **Send an email (V2)** action.
-
-Compare the information received by the trigger with the information displayed in the email.
-
-**Expected result:** The flow sends an email to your own account containing the information available from the device. Some location fields may be empty or unavailable.
+1. Seleccioná **Guardar**.
+2. Verificá que Power Automate confirme que el flujo se guardó correctamente.
 
 ---
 
-# Appendix: Handle Missing Trigger Token Values
+# Parte 2. Ejecutar el flujo desde un dispositivo móvil
 
-**Optional Exercise**
+## Paso 1. Abrir Power Automate Mobile
 
-## Objective
+1. Abrí la aplicación **Power Automate** en tu dispositivo móvil.
+2. Iniciá sesión con tu cuenta de Microsoft 365.
+3. Verificá que estés utilizando el mismo entorno donde creaste el flujo.
+4. Accedé a la sección de flujos instantáneos.
+5. Buscá el flujo **Informe de información del dispositivo**.
 
-Modify the existing flow to display **"Not available"** when a trigger token does not contain a value.
+## Paso 2. Ejecutar el flujo
 
-This exercise introduces Power Automate expressions and basic handling of missing data.
+1. Seleccioná el flujo.
+2. Si el dispositivo solicita permisos para acceder a tu ubicación, autorizalos.
+3. Seleccioná **Ejecutar flujo**.
+4. Esperá a que finalice la ejecución.
 
-## Step 1: Open the existing flow
+## Paso 3. Revisar el correo recibido
 
-1. Open [Power Automate](https://make.powerautomate.com).
-2. Select **My flows**.
-3. Open **Device Information Report**.
-4. Select **Edit**.
-5. Expand **Send an email (V2)**.
+1. Abrí Outlook.
+2. Buscá el correo con el asunto **Informe de información del dispositivo**.
+3. Revisá los valores incluidos en el mensaje.
 
-Do not create a new flow.
+### Preguntas para analizar
 
-## Step 2: Inspect a trigger token
+1. ¿Qué información de ubicación se obtuvo correctamente?
+2. ¿Aparecen la latitud y la longitud?
+3. ¿La dirección completa contiene información precisa?
+4. ¿Se obtuvieron correctamente la fecha y la hora?
+5. ¿El nombre de usuario y el correo electrónico son correctos?
+6. ¿Hay campos vacíos o sin información?
 
-Before modifying the email, identify the internal property used by the token.
+## Paso 4. Examinar el historial de ejecución
 
-1. Open a successful execution from the flow's run history.
-2. Expand **Manually trigger a flow**.
-3. Inspect the trigger outputs.
-4. Identify the property corresponding to the token you want to modify.
+1. Regresá a Power Automate desde el navegador.
+2. Seleccioná **Mis flujos**.
+3. Abrí **Informe de información del dispositivo**.
+4. Accedé al historial de ejecuciones.
+5. Seleccioná la ejecución más reciente.
+6. Examiná las entradas y salidas del desencadenador y de la acción **Enviar un correo electrónico (V2)**.
 
-The displayed token name and its internal property name may be different.
+Compará los valores recibidos por el desencadenador con los que aparecen en el correo.
 
-## Step 3: Replace a token with an expression
+### Resultado esperado
 
-Return to the flow editor.
+El flujo envía un correo electrónico a tu propia cuenta con la información disponible del dispositivo.
 
-1. Locate the **City** field in the email body.
-2. Remove the existing City token.
-3. Place the cursor after **City:**.
-4. Open the expression editor using **fx**.
-5. Enter an expression using the actual property name identified in the previous step.
+Algunos campos relacionados con la ubicación pueden aparecer vacíos o no estar disponibles, dependiendo de los permisos y de la información proporcionada por el dispositivo.
 
-For example, if the trigger output contains a property named `city`, use:
+---
+
+# Anexo. Manejo de valores faltantes mediante expresiones
+
+**Actividad opcional**
+
+## Objetivo
+
+Modificar el flujo existente para que los campos sin información muestren el texto **«No disponible»** en lugar de quedar vacíos.
+
+Esta actividad permite introducir el uso de expresiones en Power Automate y el tratamiento de valores faltantes.
+
+## Paso 1. Abrir el flujo existente
+
+1. Accedé a [Power Automate](https://make.powerautomate.com).
+2. Seleccioná **Mis flujos**.
+3. Abrí **Informe de información del dispositivo**.
+4. Seleccioná **Editar**.
+5. Expandí la acción **Enviar un correo electrónico (V2)**.
+
+**No crees un nuevo flujo.** Vamos a mejorar el que ya construimos.
+
+## Paso 2. Identificar el nombre interno de un token
+
+Antes de modificar el correo, necesitamos conocer el nombre interno de la propiedad que contiene el valor.
+
+1. Abrí una ejecución anterior del flujo.
+2. Expandí el desencadenador **Desencadenar un flujo manualmente**.
+3. Examiná las salidas del desencadenador.
+4. Identificá la propiedad correspondiente al token que querés modificar.
+
+El nombre interno de una propiedad puede ser diferente del nombre que aparece en la interfaz.
+
+## Paso 3. Reemplazar un token por una expresión
+
+Regresá al editor del flujo.
+
+1. En la acción **Enviar un correo electrónico (V2)**, ubicá el campo **Ciudad** dentro del cuerpo.
+2. Eliminá únicamente el token de contenido dinámico asociado a la ciudad.
+3. Colocá el cursor después de **Ciudad:**.
+4. Seleccioná **fx** para abrir el editor de expresiones.
+5. Ingresá una expresión utilizando el nombre interno de la propiedad.
+
+Por ejemplo, si la propiedad se llama `city`, utilizá:
 
 ```text
-if(empty(triggerBody()?['city']), 'Not available', triggerBody()?['city'])
+if(empty(triggerBody()?['city']), 'No disponible', triggerBody()?['city'])
 ```
 
-6. Insert the expression into the email body.
+6. Insertá la expresión en el cuerpo del correo.
 
-**Important:** `city` is an example property name. Verify the actual property before using the expression.
+**Importante:** `city` es un nombre ilustrativo. Verificá el nombre real de la propiedad antes de utilizar la expresión.
 
-### Understanding the expression
+### ¿Cómo funciona la expresión?
 
-The expression uses two functions:
+Utilizamos dos funciones:
 
-- **empty():** Checks whether a value is empty or null.
-- **if():** Returns one value when the condition is true and another when it is false.
+**empty()**
 
-If the value is missing, the expression returns:
+Comprueba si un valor está vacío o es nulo.
 
-`Not available`
+**if()**
 
-Otherwise, it returns the original value.
+Evalúa una condición y devuelve un resultado diferente según sea verdadera o falsa.
 
-## Step 4: Apply the same logic to other fields
+En nuestro ejemplo:
 
-Repeat the procedure for other tokens that may contain missing values.
+- Si el valor está vacío, devuelve **No disponible**.
+- Si contiene información, devuelve el valor original.
 
-For each field:
+## Paso 4. Aplicar el mismo tratamiento a otros campos
 
-1. Identify its internal property name.
-2. Remove the original dynamic content token.
-3. Insert an expression using **if()** and **empty()**.
-4. Preserve the original field label.
+Repetí el procedimiento para los demás campos que puedan contener valores faltantes.
 
-Do not assume that every token uses the same internal naming convention.
+Para cada uno:
 
-## Step 5: Save and test
+1. Identificá el nombre interno de la propiedad.
+2. Eliminá el token original del cuerpo del correo.
+3. Incorporá una expresión utilizando las funciones **if()** y **empty()**.
+4. Conservá la etiqueta original del campo.
 
-1. Select **Save**.
-2. Open Power Automate Mobile.
-3. Run **Device Information Report** again.
-4. Open the new email.
-5. Compare the results with the first execution.
+No asumas que todos los tokens utilizan la misma estructura interna.
 
-### Questions
+## Paso 5. Guardar y ejecutar nuevamente
 
-1. Which fields originally contained empty values?
-2. Did the expressions replace those values with "Not available"?
-3. What is the difference between using dynamic content directly and using an expression?
-4. Why is it important to handle missing information in automated processes?
+1. Seleccioná **Guardar**.
+2. Abrí Power Automate Mobile.
+3. Ejecutá nuevamente **Informe de información del dispositivo**.
+4. Abrí el nuevo correo recibido.
+5. Compará los resultados con los de la primera ejecución.
+
+### Preguntas para analizar
+
+1. ¿Qué campos aparecían vacíos originalmente?
+2. ¿Las expresiones reemplazaron esos valores por «No disponible»?
+3. ¿Qué diferencia existe entre utilizar directamente un token y utilizar una expresión?
+4. ¿Por qué es importante controlar los valores faltantes en un proceso automatizado?
 
 ---
 
-## Conclusion
+# Conclusiones
 
-In this lab, you created an instant cloud flow that collects information from a mobile device and sends it by email.
+En este laboratorio creaste un flujo instantáneo que utiliza información proporcionada por un dispositivo móvil y la envía mediante correo electrónico.
 
-You explored how Power Automate uses trigger tokens to access information such as location, date, time, and user identity.
+Aprendiste a:
 
-In the optional appendix, you enhanced the existing flow by introducing expressions to handle missing values.
+- Utilizar tokens del desencadenador.
+- Incorporar contenido dinámico.
+- Obtener información de ubicación, fecha, hora y usuario.
+- Ejecutar flujos desde un dispositivo móvil.
+- Examinar el historial de ejecución.
 
-**Key takeaway:** Dynamic content allows flows to use information available at execution time, while expressions provide additional control over how that information is processed.
+En el anexo opcional, mejoraste el flujo existente mediante expresiones que permiten controlar valores faltantes.
+
+**Concepto clave:** El contenido dinámico permite utilizar información disponible durante la ejecución de un flujo. Las expresiones permiten procesar esa información y controlar cómo se presenta el resultado.
