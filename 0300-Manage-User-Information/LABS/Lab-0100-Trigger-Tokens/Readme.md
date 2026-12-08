@@ -33,36 +33,44 @@ Al finalizar el laboratorio, podrás:
 
 ## Paso 1. Crear un nuevo flujo
 
-1. Accedé a [Power Automate](https://make.powerautomate.com).
-2. En el menú izquierdo, seleccioná **Crear**.
-3. Seleccioná **Flujo de nube instantáneo**.
-4. Ingresá el siguiente nombre:
+* Accedé a [Power Automate](https://make.powerautomate.com).
+* En el menú izquierdo, seleccioná **Crear**.
+* Seleccioná **Flujo de nube instantáneo**.
+* Ingresá el siguiente nombre:
 
-   **Informe de información del dispositivo**
+```
+Informe de información del dispositivo
+```
 
-5. Seleccioná el desencadenador:
-   
-     **Herramientas Integradas**- > **Desencadenar un flujo manualmente**.
+* Seleccioná el desencadenador:
 
-7. Hacé clic en **Crear**.
+```
+Herramientas Integradas - > Desencadenar un flujo manualmente
+```
+
+* Hacé clic en **Crear**.
 
 ## Paso 2. Agregar una acción para enviar un correo
 
-1. Debajo del desencadenador, seleccioná **+** para agregar una acción.
-2. Buscá el conector **Office 365 Outlook**.
-3. Seleccioná la acción **Enviar un correo electrónico (V2)**.
-4. Configurá los siguientes campos:
+* Debajo del desencadenador, seleccioná **+** para agregar una acción.
+* Buscá el conector y la accion
+
+```
+Office 365 Outlook -> Enviar un correo electrónico (V2)
+```
+* Seleccioná la acción
+* Configurá los siguientes campos:
 
    **Para:** Tu propia dirección de correo electrónico.
 
    **Asunto:** Informe de información del dispositivo
 
-**Importante:** El correo debe enviarse exclusivamente a tu propia cuenta. No utilices listas de distribución ni direcciones de otros participantes.
 
 ## Paso 3. Incorporar los tokens del desencadenador
 
 En el campo **Cuerpo** del correo, prepará el siguiente contenido:
 
+```
 **Informe de información del dispositivo**
 
 **Información de ubicación**
@@ -85,15 +93,16 @@ En el campo **Cuerpo** del correo, prepará el siguiente contenido:
 
 - Nombre de usuario:
 - Correo electrónico del usuario:
+```
 
 ### Insertar el contenido dinámico
 
 Para cada uno de los campos:
 
-1. Colocá el cursor después de los dos puntos.
-2. Seleccioná el ícono del rayo para abrir **Contenido dinámico**.
-3. Buscá el token correspondiente.
-4. Seleccionalo para incorporarlo al cuerpo del correo.
+* Colocá el cursor después de los dos puntos.
+* Seleccioná el ícono del rayo para abrir **Contenido dinámico**.
+* Buscá el token correspondiente.
+* Seleccionalo para incorporarlo al cuerpo del correo.
 
 Utilizá los siguientes tokens:
 
@@ -112,12 +121,13 @@ Utilizá los siguientes tokens:
 | Nombre de usuario | User name |
 | Correo electrónico | User email |
 
-**Nota:** Los nombres de los tokens pueden aparecer traducidos según el idioma de la interfaz. Si alguno no aparece disponible, registrá esa situación y continuá con los demás.
+> [!NOTE]
+> Los nombres de los tokens pueden aparecer traducidos según el idioma de la interfaz. Si alguno no aparece disponible, registrá esa situación y continuá con los demás.
 
 ## Paso 4. Guardar el flujo
 
-1. Seleccioná **Guardar**.
-2. Verificá que Power Automate confirme que el flujo se guardó correctamente.
+* Seleccioná **Guardar**.
+* Verificá que Power Automate confirme que el flujo se guardó correctamente.
 
 ---
 
@@ -125,11 +135,11 @@ Utilizá los siguientes tokens:
 
 ## Paso 1. Abrir Power Automate Mobile
 
-1. Abrí la aplicación **Power Automate** en tu dispositivo móvil.
-2. Iniciá sesión con tu cuenta de Microsoft 365.
-3. Verificá que estés utilizando el mismo entorno donde creaste el flujo.
-4. Accedé a la sección de flujos instantáneos.
-5. Buscá el flujo **Informe de información del dispositivo**.
+* Abrí la aplicación **Power Automate** en tu dispositivo móvil.
+* Iniciá sesión con tu cuenta de Microsoft 365.
+* Verificá que estés utilizando el mismo entorno donde creaste el flujo.
+* Accedé a la sección de flujos instantáneos.
+* Buscá el flujo **Informe de información del dispositivo**.
 
 ## Paso 2. Ejecutar el flujo
 
