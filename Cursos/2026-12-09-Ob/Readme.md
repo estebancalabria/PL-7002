@@ -167,3 +167,17 @@ Temperatura entre @{outputs('Get_forecast_for_today')?['body/responses/daily/tem
 
 ---
 
+# Formulas y Trabajo con Fechas
+
+* Voy a ver el tema del formato de la fecha y le pido ayuda a Copilot
+
+```
+Estoy en power automate. A mandar un correo LA fecha me la muestra asi  2026-12-09T04:00:00+00:00 y quiero que me la mueste con el formato dd/mm/aaaaa (dia/mes/anio). Que funcion uso y como la uso
+```
+
+* Me deberia haber devuelto
+
+```
+formatDateTime(outputs('Get_forecast_for_today')?['body/responses/daily/valid'], 'dd/MM/yyyy' )
+```
+
