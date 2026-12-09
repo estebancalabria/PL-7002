@@ -24,6 +24,10 @@ Para uso General
    * https://www.microsoft365.com/launch/sharepoint
    * https://onenote.cloud.microsoft/
    * https://forms.cloud.microsoft/
+* Posibilidad de uso Mobile
+  * PoweAutomate se puede utilizar desde el celular
+  * PowerApps tiene la aplicacion de celular
+
 
 # Programa
 
@@ -47,5 +51,36 @@ Para uso General
     * Permisos
 * Gobernanza
     * Permisos
+* Licencia
 
-  
+# Programa del Curso
+
+* Introduccion al Ecosistema Power
+* Power Automate : conceptos, conectos, triggers, acciones
+   * Orientar a  pipelines de Consumo De Datos
+* Flujos de Power Automate
+  * Ejecutar un flujo manualmente
+  * Ejecutar un flujo periodicamente
+  * Ejecutar flujos como respuesta a una accion
+    * Se agrego un archivo a Sharepoint
+    * Se completo una encuesta en forms
+    * Se recibio un correo
+* Flujo de Datos (con excel)
+* Fujo con Aprobaciones
+    * Human-In-The-Loop
+* Integracion de los flujos con datos y servicios empresariales
+    * Integrar con los productos de Office que usamos diariamente
+* IA en Flujos
+    * IA para ayudarnos a generar el flujo
+    * IA en el medio del flujo
+        * Nirvana de la productividad
+* Montoreo y manejo de Errores
+* Pensar desde los objetivo de negocio com plantear automatizaciones para estandarizar la forma de trabajo
+    * Evitar tareas repetivas
+    * Evitar errores manuales
+    * Concentrarnos en cuestiones de negocio mas que en cuestiones tecnicas
+    * Construir procesos mas inteligentes
+
+# Power Automate
+
+
