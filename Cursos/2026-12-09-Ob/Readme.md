@@ -13,6 +13,8 @@ Para uso General
        * Observen la interfaz El idioma y las opciones
    * https://app.powerbi.com/
          * Observen la interfaz
+   * https://admin.powerplatform.microsoft.com/
+         * Para el administrador
 * 365
    * https://outlook.com/
    * https://outlook.cloud.microsoft/calendar/
@@ -20,8 +22,11 @@ Para uso General
    * https://excel.cloud.microsoft/
    * https://www.microsoft365.com/launch/onedrive
    * https://www.microsoft365.com/launch/sharepoint
-    * 
+   * https://onenote.cloud.microsoft/
 
 # Programa
 
 * Introduccion a la Plataforma Power
+
+* Entornos
+  * 
