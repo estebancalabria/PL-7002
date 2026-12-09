@@ -98,4 +98,72 @@ Para uso General
 
 # Power Automate
 
+* Vamos a crear nuestro primer Flujo
+
+* Voy a power Automate
+
+* Voy a Home -> Create Blank
+  * Desencadenador o Trigger
+      * Manual Trigger Flow
+      * Recurrence (Cada X Tiempo)
+      * Cuando pasa algo
+        * Forms - When a REsponse is Submited
+        * 365 Outlook - When an Email Arrives
+       
+* Vamos a usar "Manual Trigger Flow"
+
+* Accione
+    * Algunas tienen conectores : la forma de autenticarse con la herramienta
+
+* Vamos a usar:
+  * Office 365 Outlook -> Send an Email V2
+    * La primera vez hay que autenticar para crear la conexion
+    * Hay que completar el mail de destino, el subject y el body
+
+* Salvamos y vamos a dar test
+
+> [!NOTE]
+> Sugiera abrir en una solapa nueva e log de ejectucion de fluos
+
+* Cheque en el correo que se ejecuto el primer flujo de power automate
+
+* Ahora manda un correo fijo, pero quiero que me mande el clima que hace en una ciudad
+    * Voy a usar la Accion:
+      * MSN Weather -> Get Forecast for today
+      * Completar para que me de el tiempo en "San Juan, Puerto Rico"
+      * Si tengo una duda de como completar un campo se lo pregunto a Copilot
+
+* El cuerpo de correo queda
+
+```
+Reporte del Clima para @{outputs('Get_forecast_for_today')?['body/responses/daily/valid']} en @{outputs('Get_forecast_for_today')?['body/responses/source/location']}
+
+Condiciones: @{outputs('Get_forecast_for_today')?['body/responses/daily/pvdrCap']}
+Probabilidad Lluvia: @{outputs('Get_forecast_for_today')?['body/responses/daily/precip']} %
+Humedad entre @{outputs('Get_forecast_for_today')?['body/responses/daily/rhLo']} y @{outputs('Get_forecast_for_today')?['body/responses/daily/rhHi']}
+Temperatura entre @{outputs('Get_forecast_for_today')?['body/responses/daily/tempLo']} y @{outputs('Get_forecast_for_today')?['body/responses/daily/tempHi']}
+
+```
+
+* Creo que la idea mejor es que este flujo se ejecute todos los dias solo y no dependa de hacerlo manuanalmente
+
+* Voy a borrar el trigger manual y lo voy a reemplazar por recurrencia
+
+> [!NOTE]
+> Tip: No se olvide que si no saben  que completar hagan una captura de pantalla con [Windows] + [Shift] + S
+
+* Queda ASI:
+
+<img width="396" height="371" alt="image" src="https://github.com/user-attachments/assets/49326fcc-18cc-4cc9-98d7-04467acc0006" />
+
+* El workflow me quedo asi
+
+<img width="286" height="253" alt="image" src="https://github.com/user-attachments/assets/450a20a5-1669-44d8-8ea8-0bfed7ee6153" />
+
+---
+
+# Evaluamos lo aprendido
+*  https://play.kahoot.it/v2/lobby?quizId=e2c9a0be-072b-4891-a110-e02f48878234
+
+---
 
