@@ -181,3 +181,61 @@ Estoy en power automate. A mandar un correo LA fecha me la muestra asi  2026-12-
 formatDateTime(outputs('Get_forecast_for_today')?['body/responses/daily/valid'], 'dd/MM/yyyy' )
 ```
 
+* Las formulas me permiten transfomrmar una entrada en otra cosa
+    * Formato de fecha
+    * Poner texto con Mayuscula
+    * Contar un pparte de un texto
+    * Parsear un json o XML
+
+* MAnejar Fecha y Hora es un tema en cualquier plataforma
+  * Tambien se puede hacer por acciones
+  * Hay acciones que aparecen con "Date Time"
+ 
+<img width="439" height="390" alt="image" src="https://github.com/user-attachments/assets/b21dd0a7-ef35-4878-9de0-27276eadf782" />
+
+* Vamos a agregar el Get Current Time
+
+* Ante un error la vista de codigo es muy util para que copilot entienda cual es eerror que ocurre
+
+```
+Tengo esta accion : "{
+ "type": "OpenApiConnection",
+ "inputs": {
+ "parameters": {
+ "emailMessage/To": "Instructor365.1@itcollege.com.ar",
+ "emailMessage/Subject": "Clima informado desde Power Automate",
+ "emailMessage/Body": "<b>Reporte del Clima para </b>@{formatDateTime(outputs('Get_forecast_for_today')?['body/responses/daily/valid'], 'dd/MM/yyyy' )}<b> </b>en @{San Juan, Puerto Rico}<br>Hora Actual: @{body('Current_time')}<br>Condiciones: @{Mostly sunny}Probabilidad Lluvia: @{2} %Humedad entre @{63} y @{85}Temperatura entre @{25} y @{30}<br><br>",
+ "emailMessage/Importance": "Normal"
+ },
+ "host": {
+ "apiId": "/providers/Microsoft.PowerApps/apis/shared_office365",
+ "connection": "shared_office365",
+ "operationId": "SendEmailV2"
+ }
+ },
+ "runAfter": {
+ "Current_time": [
+ "SUCCEEDED"
+ ]
+ }
+}" Agregue un paso de get Current Time y agora me tra el error "Los parámetros de entrada de la operación "Send_an_email_(V2)" contienen expresiones no válidas. Corrija las expresiones no válidas para los parámetros de entrada de la operación "Send_an_email_(V2)"." Arregle lo de la formula pero sigue igual. Dame el json corregido
+```
+
+> [!NOTE]
+> Es posible que cuando agregue acciones entre acciones existentes tenga que volver a chequer lo que hice antes por si Power Automate cambio algo detras 
+
+
+--- 
+
+# Integracion con Herramientas 365 y Condiciones
+
+* Vamos a entrar a Microsoft Forms y crear un formulario
+  * https://forms.cloud.microsoft/
+ 
+* Creo el formulario con Microsoft Forms
+
+```
+Quiero un formulario donde el usuario pueda evaluar un servicio de 1 a 5 estrellas y un campo libre para poner un comentario
+```
+
+* Vamos a crear un flujo que mande un mail 
