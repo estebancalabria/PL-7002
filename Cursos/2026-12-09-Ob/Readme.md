@@ -262,6 +262,15 @@ Comentario : @{outputs('Get_response_details')?['body/redbba67a97ed4eeaa0fe53b5e
 
 <img width="587" height="251" alt="image" src="https://github.com/user-attachments/assets/5f8b1222-a65b-4138-a63d-89daa80982b0" />
 
+---
+
+# Vamos  a evaluar nuestros conocimientos
+
+* https://kahoot.it/?pin=490423&refer_method=link
+
+---
+
+
 ### Condiciones
 
 
