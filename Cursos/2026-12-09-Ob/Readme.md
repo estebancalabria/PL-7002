@@ -84,6 +84,12 @@ Para uso General
     * Concentrarnos en cuestiones de negocio mas que en cuestiones tecnicas
     * Construir procesos mas inteligentes
 
+* Referencia
+  * https://learn.microsoft.com/en-us/credentials/applied-skills/create-and-manage-automated-processes-with-power-automate/
+      * Pueden Rendir la applied Skill
+
+---
+  
 # Power Automate
 
 
