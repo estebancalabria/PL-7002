@@ -377,3 +377,18 @@ int( outputs('Get_response_details')?['body/r79b22f9c431440dda9ace978aa91aa35'] 
 Convertir ambos campos en un tabla
 ```
 
+* Trigger : Manual
+  
+* Accion : List Rows Present in a table
+  * Location : One Drive for Business
+
+* Accion : Control -> Apply to Each
+    * Parametro de elementos del paso anterior
+
+* Adentro voy a poner una condicion
+  
+  * Uso esta formula
+ 
+```
+int(items('Apply_to_each')?['Monto'])
+```
