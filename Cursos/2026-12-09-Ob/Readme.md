@@ -18,7 +18,9 @@ Para uso General
    * https://outlook.cloud.microsoft/calendar/
    * https://teams.cloud.microsoft/
    * https://excel.cloud.microsoft/
-   * 
+   * https://www.microsoft365.com/launch/onedrive
+   * https://www.microsoft365.com/launch/sharepoint
+    * 
 
 # Programa
 
