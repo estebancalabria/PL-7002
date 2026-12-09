@@ -89,7 +89,13 @@ Para uso General
       * Pueden Rendir la applied Skill
 
 ---
-  
+
+# Evaluemos lo aprendido
+
+> https://kahoot.it/?pin=522680&refer_method=link
+
+---
+
 # Power Automate
 
 
