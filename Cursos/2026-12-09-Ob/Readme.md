@@ -392,3 +392,8 @@ Convertir ambos campos en un tabla
 ```
 int(items('Apply_to_each')?['Monto'])
 ```
+
+* Accion : Add row into a Table
+  * Elijo el libro
+    * Cliente -> items('Apply_to_each')?['Ciente']
+    * Monto -> items('Apply_to_each')?['Monto']
