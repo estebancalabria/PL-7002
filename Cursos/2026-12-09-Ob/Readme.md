@@ -238,4 +238,25 @@ Tengo esta accion : "{
 Quiero un formulario donde el usuario pueda evaluar un servicio de 1 a 5 estrellas y un campo libre para poner un comentario
 ```
 
-* Vamos a crear un flujo que mande un mail 
+* Vamos a crear un flujo que mande un mail (o que agregue una respuesta a una lista de sharepoint)
+
+* Creamos el Flujo
+  * Trigger : Microsoft Forms -> When a new response is submited
+      * Tenemos que autenticar
+      * Tenemos que elegir el form
+  * Accion : Microsofr Forms -> Get Response Details
+      * Completamos el form ID
+      * Response ID lo sacamos del paso anterior
+  * Accion : Send Mail V2
+      * La usamos para ver la respuesta
+
+* El cody del send Mail me va a quedar
+
+```
+Se responsdio
+Puntaje : @{outputs('Get_response_details')?['body/r79b22f9c431440dda9ace978aa91aa35']}
+Comentario : @{outputs('Get_response_details')?['body/redbba67a97ed4eeaa0fe53b5e4d2d68e']}
+```
+
+<img width="587" height="251" alt="image" src="https://github.com/user-attachments/assets/5f8b1222-a65b-4138-a63d-89daa80982b0" />
+
