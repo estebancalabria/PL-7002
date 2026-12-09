@@ -1,4 +1,4 @@
-# 0500 - Recurrence: Flujos programados
+# Recurrence: Flujos programados
 
 ## Objetivo
 
