@@ -397,3 +397,8 @@ int(items('Apply_to_each')?['Monto'])
   * Elijo el libro
     * Cliente -> items('Apply_to_each')?['Ciente']
     * Monto -> items('Apply_to_each')?['Monto']
+
+<img width="383" height="371" alt="image" src="https://github.com/user-attachments/assets/afd7d7ac-1008-4511-964f-d0f45542eee1" />
+
+* Le agregaria la accion
+  * Start and wait for aproval
