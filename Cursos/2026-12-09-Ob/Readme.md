@@ -65,6 +65,9 @@ Para uso General
     * Se agrego un archivo a Sharepoint
     * Se completo una encuesta en forms
     * Se recibio un correo
+* Acciones dentro de los flujos
+  * Conectar acciones
+  * Formulas dinamicas
 * Flujo de Datos (con excel)
 * Fujo con Aprobaciones
     * Human-In-The-Loop
