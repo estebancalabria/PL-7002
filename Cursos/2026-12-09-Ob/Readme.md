@@ -330,7 +330,32 @@ Conclusión: usá int() sobre la respuesta de Forms y mantené el 2 como número
 int( outputs('Get_response_details')?['body/r79b22f9c431440dda9ace978aa91aa35'] )
 ```
 
+### Curiosidad
+
+* Prestarle atencion a las acciones que estan bajo el grupo
+  * Ai Builder
+  * AI Capabilities
+
 ---
 
 ## Integrcion con  Sharepoint
+
+* Vamos a Crear un Sitio o en su defecto Usar un sitio de Pruebas
+
+* En el inicio creamos una lista llamada "RevisionEncuesta"
+  * A la lista agregarle dos culumnas
+    * Puntaje
+      * Tipo Numero
+    * Observacion
+      * Tipo Texto / Varias Lineas de Texto
+     
+* Reemplazr el mandar un email por una accion "Agregar elemento a lista de Sharepoint"
+  * Accion : Create Iteam
+  * En avanzado elegir : Titulo, Puntuacion, Observacion
+    * Titulo : Pongo un texto arbitrario (Esta columna ya venia pero no la borre)
+    * Puntuacion : Tengo que usar la formula que tenia en la condicion porque espera un valor numerico
+    * Observacion : Ahi puedo hacer el mapeo directo con la respuesta del form
+
+<img width="762" height="410" alt="image" src="https://github.com/user-attachments/assets/dbf95413-35be-4013-ad82-c10477334c5d" />
+
 
