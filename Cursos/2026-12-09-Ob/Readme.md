@@ -359,3 +359,21 @@ int( outputs('Get_response_details')?['body/r79b22f9c431440dda9ace978aa91aa35'] 
 <img width="762" height="410" alt="image" src="https://github.com/user-attachments/assets/dbf95413-35be-4013-ad82-c10477334c5d" />
 
 
+----
+
+# Aprobacion y Pipeline de Datos
+
+* Primero vamos a generar dos Excel
+  * Transacciones
+  * TransaccionesParaInformar
+
+* Columnas
+  * Cliente
+  * Monto
+
+* Convertir ambos campos en una tabla con copilot dentro de Excel
+
+```
+Convertir ambos campos en un tabla
+```
+
