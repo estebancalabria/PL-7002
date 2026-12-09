@@ -273,6 +273,62 @@ Comentario : @{outputs('Get_response_details')?['body/redbba67a97ed4eeaa0fe53b5e
 
 ### Condiciones
 
+* Vamos incorporar que se notifique la respuesta solamente si es menor que 2 la calificacion
+
+* Vamos a buscar la accion
+  * Control -> Condition
+
+<img width="803" height="299" alt="image" src="https://github.com/user-attachments/assets/6f89a156-74cf-459e-83e9-a68644c1f5a7" />
+
+
+> [!NOTE]
+> Cuando hay condiciones es recomendable ponerle un nombre significativo para que se mas facil entender de un vistazo que hace el flujo
+
+<img width="426" height="368" alt="image" src="https://github.com/user-attachments/assets/05d27b1a-3f8c-4ff0-b38b-d6f91e7aca12" />
+
+* Me tiro un error
+
+* Copilot me dice como corregirlo
+
+```
+El error ocurre porque estás comparando un String (texto) con un Integer (número).
+
+En tu condición:
+
+Izquierda: la calificación de Microsoft Forms llega como texto.
+Operador: is less or equal to
+Derecha: 2 es un número entero.
+✅ Solución recomendada
+
+Aunque preferís modificar el 2, lo correcto es convertir la calificación a número.
+
+En el primer campo (donde está el contenido dinámico de Forms), hacé clic.
+Seleccioná Expresión (fx).
+Escribí:
+int(outputs('Get_response_details')?['body/r79b22f9c...'])
+
+
+Importante: la ruta body/r79b22f9c... está incompleta porque en tu captura aparece truncada. Tenés que conservar la referencia completa de tu campo.
+
+Dejá el operador is less or equal to.
+Dejá el valor 2 como está.
+¿Por qué no modificar el 2?
+
+Podrías convertirlo a texto mediante:
+
+string(2)
+
+
+Pero lessOrEquals() necesita comparar valores numéricos para evaluar correctamente una calificación.
+
+Conclusión: usá int() sobre la respuesta de Forms y mantené el 2 como número. Así la condición evaluará correctamente si la calificación es menor o igual a 2.
+```
+
+* Tengo que copiar el texto tecnico del contenido dinamico y ponerselo como parametro de una una formula f(X). Me tendria que quedar algo asi
+
+```
+int( outputs('Get_response_details')?['body/r79b22f9c431440dda9ace978aa91aa35'] )
+```
 
 ---
 
